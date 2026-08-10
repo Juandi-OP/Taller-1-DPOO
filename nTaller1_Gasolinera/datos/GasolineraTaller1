@@ -1,0 +1,13 @@
+tipo:Extra:20:150.0
+tipo:Corriente:14:150.0
+tipo:Diesel:12:200.0
+tipo:Premium:25:150.0
+surtidor:Juanita:Extra:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+surtidor:David:Extra:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+surtidor:Laura:Extra:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+surtidor:John:Extra:0.0:Corriente:0.0:Diesel:0.0:Premium:0.0
+empleado:Juanita:0
+empleado:Laura:0
+empleado:David:0
+empleado:John:0
+empleado:Juan Diego:0
